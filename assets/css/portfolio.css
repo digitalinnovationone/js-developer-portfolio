@@ -13,6 +13,14 @@
     flex-direction: column;
     justify-content: flex-start;
     margin: 1rem 0;
+    padding: 0.75rem;          /* adicionado */
+    border-radius: 8px;        /* adicionado */
+    transition: transform 0.3s ease, background-color 0.3s ease; /* adicionado */
+}
+
+.portfolio li:hover {
+    transform: translateY(-5px);       /* adicionado */
+    background-color: #1a1a1a;         /* adicionado */
 }
 
 .portfolio li h3 {
