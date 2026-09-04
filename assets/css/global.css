@@ -16,6 +16,7 @@ body {
 a {
     color: #fff;
     text-decoration: none;
+    padding-bottom: 5px;
 }
 
 a:hover {
@@ -58,10 +59,8 @@ a:hover {
     .main {
         max-width: 1024px;
         margin: 1rem auto;
-    }
-
-    .main::before,
-    .main::after {
-        width: 70vw;
+        display: flex auto;
+        justify-content: center;
+        flex-direction: column;
     }
 }

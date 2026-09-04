@@ -4,9 +4,20 @@ footer {
     flex-direction: row;
     justify-content: flex-end;
     align-items: center;
+    justify-content: center;
     padding: 1rem;
+    margin-top: 2rem;
 }
 
-footer img {
-    max-width: 100px;
+footer>a {
+    display: block;
+    text-align: center;
+    font-size: 1rem;
+    color: white;
+    padding: 20px 0;
+    transition: color 0.3s;
+}
+
+footer>a:hover {
+    text-decoration: none;
 }

@@ -1,78 +1,132 @@
 {
-  "name": "Renan J Paula",
-  "photo": "https://avatars.githubusercontent.com/u/3266640?v=4",
-  "job": "Tech Lead no S3 Bank",
-  "location": "São Paulo - SP",
-  "phone": "(16) 98159-7656",
-  "email": "renanjohannsen@gmail.com",
+  "name": "Julio Cezar da Silva Alves",
+  "photo": "assets/img/personal-photo.png",
+  "job": "Desenvolvedor Full Stack",
+  "location": "Meia Praia, Itapema - SC",
+  "phone": "(47) 99252-7514",
+  "email": "juliocsalves@gmail.com",
+  "about":  "<p>Profissional com perfil altamente analítico, lógico e orientado à resolução de problemas, com facilidade para identificar padrões, compreender sistemas complexos e transformar desafios em soluções práticas e estruturadas.</p><p>Tenho forte afinidade com tecnologia, desenvolvimento de software, automação de processos e arquitetura de soluções, combinando raciocínio lógico, pensamento sistêmico e capacidade de aprendizado autodirigido.</p><p>Meu diferencial está na forma como abordo problemas: gosto de entender o funcionamento completo de um sistema, identificar gargalos, organizar informações e buscar soluções mais eficientes. Tenho facilidade para atuar com autonomia, aprofundar-me em temas complexos e desenvolver conhecimento técnico de forma contínua.</p><p>Possuo experiência e formação na área de tecnologia, com perfil especialmente compatível com atividades que envolvam análise, lógica, estruturação de processos, desenvolvimento, automação e resolução de problemas técnicos.</p><p>Sou uma pessoa objetiva, comprometida com resultados e com forte capacidade de concentração em atividades que despertam meu interesse técnico. Como profissional neurodivergente, com diagnóstico de TEA nível 1, desenvolvi uma forma particular de processar informações, com grande valorização de lógica, padrões, organização e profundidade na análise.</p><p>Busco uma oportunidade em que possa transformar essas características em valor real para a empresa, contribuindo com soluções, evolução técnica e resultados concretos.</p>",
+  "pcd": "Vaga PCD - Autismo nível 1",
   "skills": {
     "hardSkills": [
       {
-        "name": "Nodejs",
-        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/nodejs.png"
+        "name": "Angular",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/angular.png"
+      },
+      {
+        "name": "TypeScript",
+        "logo": "https://user-images.githubusercontent.com/12243763/33518868-6e2595c4-d76a-11e7-8260-31b4e8110c93.png"
+      },
+      {
+        "name": "HTML",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/html.png"
+      },
+      {
+        "name": "CSS",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/css.png"
       },
       {
         "name": "Java",
         "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/java.png"
       },
       {
-        "name": "Angular",
-        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/angular.png"
-      },
-      {
-        "name": "React",
-        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/react.png"
-      },
-      {
-        "name": "Mongodb",
-        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/mongodb.png"
-      },
-      {
-        "name": "Postgresql",
-        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/postgresql.png"
+        "name": "Spring Framework",
+        "logo": "https://toppng.com/uploads/preview/spring-framework-logo-115631739970c79rwadnp.png"
       }
+
     ],
     "softSkills": [
-      "Empatia",
       "Liderança",
       "Trabalho em equipe",
-      "Flexibilidade",
-      "Organização"
+      "Flexibilidade"
     ]
   },
   "languages": [
     "Português BR",
     "Inglês (intermediário)",
-    "Espanhol (intermediário)",
-    "Italiano (iniciante)"
+    "Espanhol (básico)"
   ],
   "portfolio": [
     {
       "name": "Curso Ministrado na DIO para a criação de uma Pokedex",
-      "url": "https://github.com/RenanJPaula/js-developer-pokedex",
+      "url": "https://github.com/juliocsalves/js-developer-pokedex",
+      "site": "https://juliocsalves.github.io/js-developer-pokedex/",
       "github": true
     },
     {
-      "name": "Curso Ministrado na DIO para a criação de uma página de portfolio",
-      "url": "https://github.com/RenanJPaula/js-developer-portfolio",
+      "name": "Portfólio criado usando HTML5, CSS3, Normalize e importando dados dinamicamente",
+      "url": "https://github.com/juliocsalves/curriculo",
+      "site": "https://juliocsalves.github.io/curriculo/",
+      "github": true
+    },
+    {
+      "name": "Protótipo de front-end minimalista de e-commerce usando HTML, CSS e Javascript",
+      "url": "https://github.com/juliocsalves/ecommerce",
+      "site": "https://juliocsalves.github.io/ecommerce/",
+      "github": true
+    },
+    {
+      "name": "Protótipo de blog Filhos da Anarquia usando Angular.",
+      "url": "https://github.com/juliocsalves/angular-soa",
+      "site": "https://juliocsalves.github.io/angular-soa/",
+      "github": true
+    },
+    {
+      "name": "Clone da loja virtual PlayStation Store usando Angular.",
+      "url": "https://github.com/juliocsalves/psn-store",
+      "site": "https://juliocsalves.github.io/psn-store/",
+      "github": true
+    },
+    {
+      "name": "Pokedex v2.0 utilizando framework Angular 19 Standalone, Typescript, Html5 e CSS3.",
+      "url": "https://github.com/juliocsalves/angular-pokedex.git",
+      "site": "https://juliocsalves.github.io/angular-pokedex/",
+      "github": true
+    },
+    {
+      "name": "Naruto Shinobiverse utilizando framework Angular 19 Standalone, Typescript, Html5 e CSS3.",
+      "url": "https://github.com/juliocsalves/angular-shinobiverse.git",
+      "site": "https://juliocsalves.github.io/angular-shinobiverse/",
+      "github": true
+    },
+    {
+      "name": "Design Patterns com Java: Dos Clássicos (GoF) ao Sprint Framework",
+      "url": "https://github.com/juliocsalves/lab-padroes-spring.git",
+      "site": "",
+      "github": true
+    },
+    {
+      "name": "Java RESTful API criada como parte do desafio do BootCamp Santander Dev 2023 na DIO",
+      "url": "https://github.com/juliocsalves/santander-dev-week-2023.git",
+      "site": "",
       "github": true
     }
   ],
   "professionalExperience": [
     {
-      "name": "Arquiteto de software / S3 BANK",
-      "period": "2022 - até o momento",
-      "description": "É um prazer trabalhar ao lado de tantos profissionais excepcionais e construir tantas inovações de mercado."
+      "name": "Programador III - Benner Sistemas",
+      "period": "2011 - 2011",
+      "description": "Desenvolvendo o backoffice do sistema Benner Turismo, periodo em que tive uma grande experiencia profissional."
     },
     {
-      "name": "Software Engineering Lead / DIO",
-      "period": "2021 - 2022",
-      "description": "Foi um grande prazer fazer parte deste time fantástico e poder contribuir com a transformação de tantas vidas."
+      "name": "Prefeitura de Curitibanos - SC",
+      "period": "2001 - 2016",
+      "description": "Trabalhei como agente administrativo nas secretarias de Obras, de Administração e também na secretaria de Assistencia Social"
     },
     {
-      "name": "CEO / Brain Machine",
-      "period": "2016 - 2021",
-      "description": "Anos incríveis ao lado de pessoas maravilhosas ajudando muitas empresas por todo o mundo."
+      "name": "Professor de Lab. de Informática",
+      "period": "2018-2019",
+      "description": "Atuei como professor na rede pública de ensino na Prefeitura Municipal de Baln. Camboriú."
+    },
+    {
+      "name": "Corretor de Imóveis",
+      "period": "2021 - Atual",
+      "description": "Realizando o seu sonho do imóvel na praia. Eu tenho seu imóvel!"
+    },
+    {
+      "name": "Sócio-proprietário na empresa Ponto.Com Informática",
+      "period": "2010 - 2011",
+      "description": "Manutenção e suprimentos de informática."
     }
   ]
 }
